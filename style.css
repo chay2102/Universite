@@ -1,0 +1,154 @@
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background-color: #f4f4f4;
+color: #333;
+}
+
+header {
+background-color: #0A1F44;
+color: white;
+padding: 30px;
+}
+
+.header-container {
+display: flex;
+align-items: center;
+gap: 20px;
+}
+
+.logo {
+width: 120px;
+height: 120px;
+border-radius: 50%;
+border: 4px solid #C8A200;
+padding: 5px;
+background-color: white;
+}
+
+.motto {
+font-style: italic;
+color: #C8A200;
+}
+
+nav {
+background-color: #C8A200;
+padding: 15px;
+text-align: center;
+}
+
+nav a {
+text-decoration: none;
+color: #0A1F44;
+margin: 0 20px;
+font-weight: bold;
+}
+
+nav a:hover {
+text-decoration: underline;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+background-color: white;
+margin: 20px;
+padding: 30px;
+border-radius: 8px;
+}
+
+.subnav {
+text-align:center;
+background: #f4f4f4;
+padding: 10px;
+
+}
+
+.subnav a {
+margin: 0 15px;
+text-decoration: none;
+font-weight: bold;
+color:#0b3d91;
+}
+
+.subnav a:hover {
+color: #d4af37;
+}
+
+
+h2{
+color: #0A1F44;
+border-bottom: 2px solid #C8A200;
+padding-bottom: 5px;
+}
+
+h3{ 
+color: #0b3d91;
+font-size: 26px;
+margin-top: 40px;
+border-bottom: 3px solid #d4af37;
+padding-bottom: 5px;
+}
+
+h4{
+color: #555;
+font-size: 20px;
+margin-top: 20px;
+}
+
+h5{
+color:#555;
+font-size: 17px;
+font-style: italic;
+margin-top: 10px;
+}
+
+ul{
+color:#555;
+line-height: 1.8;
+}
+ul,li{
+margin-bottom: 6px;
+}
+
+.staff-container {
+    display: flex;
+    gap:30px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    
+}
+
+.staff-card{
+    width: 220px; 
+    text-align: center;
+    background: #ffffff;
+    padding:20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 1);
+    margin: 20px;
+    margin-bottom: 25px;
+}
+
+.staff-card img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.staff-card h4{
+    margin: 5px 0;
+    color: #0b3d91;
+}
+
+footer {
+background-color: #0A1F44;
+color: white;
+text-align: center;
+padding: 20px;
+margin-top: 40px;
+}
